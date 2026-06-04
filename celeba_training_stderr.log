@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "C:\Users\trand\Desktop\GANs_training\train.py", line 334, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\trand\Desktop\GANs_training\train.py", line 228, in main
+    for real, _ in loader:
+                   ^^^^^^
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1548, in _next_data
+    return self._process_data(data, worker_id)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1586, in _process_data
+    data.reraise()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\_utils.py", line 785, in reraise
+    raise exception
+FileNotFoundError: Caught FileNotFoundError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 358, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "C:\Users\trand\Desktop\GANs_training\load_data.py", line 38, in __getitem__
+    with Image.open(self.paths[index]) as image:
+         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\trand\Desktop\GANs_training\.venv\Lib\site-packages\PIL\Image.py", line 3635, in open
+    fp = builtins.open(filename, "rb")
+FileNotFoundError: [Errno 2] No such file or directory: 'dataset\\celeba\\img_align_celeba\\img_align_celeba\\001092.jpg'
+

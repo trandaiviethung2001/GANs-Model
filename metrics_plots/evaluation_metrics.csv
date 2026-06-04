@@ -1,0 +1,2 @@
+run,generator,discriminator,generator_profile,image_size,latent_dim,num_eval_images,device,disc_accuracy,real_recall,fake_recall,real_precision,D_real_eval,D_fake_eval,fid,inception_score,inception_score_std
+64_improved,generator_ema_64_improved.pth,discriminator_64_improved.pth,improved,64,128,512,cuda,0.5,1.0,0.0,0.5,0.41240817308425903,0.3542174696922302,179.14287199790567,2.7838383432648652,0.2291650888815215

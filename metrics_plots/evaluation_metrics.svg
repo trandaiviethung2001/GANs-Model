@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1416" height="820" viewBox="0 0 1416 820" role="img">
+<defs>
+<style>
+.bg{fill:#f8fafc}.card{fill:#fff;stroke:#cbd5e1;stroke-width:1.2;rx:8}
+.title{font:700 28px Segoe UI,Arial,sans-serif;fill:#0f172a}
+.subtitle{font:400 14px Segoe UI,Arial,sans-serif;fill:#475569}
+.chart-title{font:700 18px Segoe UI,Arial,sans-serif;fill:#0f172a}
+.axis{stroke:#94a3b8;stroke-width:1}.grid{stroke:#e2e8f0;stroke-width:1}
+.tick{font:400 11px Segoe UI,Arial,sans-serif;fill:#64748b}
+.legend{font:600 12px Segoe UI,Arial,sans-serif;fill:#334155}
+.note{font:400 12px Segoe UI,Arial,sans-serif;fill:#64748b}
+.bar-label{font:600 12px Segoe UI,Arial,sans-serif;fill:#334155}
+</style>
+</defs>
+<rect class="bg" x="0" y="0" width="1416" height="820"/>
+<text class="title" x="48" y="54">GAN Evaluation Metrics</text>
+<text class="subtitle" x="48" y="80">Source: metrics_plots\evaluation_metrics.csv</text>
+<rect class="card" x="48" y="112" width="1320" height="300"/>
+<text class="chart-title" x="72" y="143">Discriminator Classification Metrics</text>
+<line class="grid" x1="110" y1="360.00" x2="1338" y2="360.00"/>
+<text class="tick" x="100" y="364.00" text-anchor="end">0.0000</text>
+<line class="grid" x1="110" y1="311.00" x2="1338" y2="311.00"/>
+<text class="tick" x="100" y="315.00" text-anchor="end">0.2500</text>
+<line class="grid" x1="110" y1="262.00" x2="1338" y2="262.00"/>
+<text class="tick" x="100" y="266.00" text-anchor="end">0.5000</text>
+<line class="grid" x1="110" y1="213.00" x2="1338" y2="213.00"/>
+<text class="tick" x="100" y="217.00" text-anchor="end">0.7500</text>
+<line class="grid" x1="110" y1="164.00" x2="1338" y2="164.00"/>
+<text class="tick" x="100" y="168.00" text-anchor="end">1.00</text>
+<rect x="134.00" y="262.00" width="277.00" height="98.00" fill="#2563eb" rx="5"/>
+<text class="bar-label" x="272.50" y="254.00" text-anchor="middle">0.5000</text>
+<text class="tick" x="272.50" y="382" text-anchor="middle">accuracy</text>
+<rect x="435.00" y="164.00" width="277.00" height="196.00" fill="#16a34a" rx="5"/>
+<text class="bar-label" x="573.50" y="156.00" text-anchor="middle">1.00</text>
+<text class="tick" x="573.50" y="382" text-anchor="middle">real recall</text>
+<rect x="736.00" y="360.00" width="277.00" height="0.00" fill="#f97316" rx="5"/>
+<text class="bar-label" x="874.50" y="352.00" text-anchor="middle">0.0000</text>
+<text class="tick" x="874.50" y="382" text-anchor="middle">fake recall</text>
+<rect x="1037.00" y="262.00" width="277.00" height="98.00" fill="#7c3aed" rx="5"/>
+<text class="bar-label" x="1175.50" y="254.00" text-anchor="middle">0.5000</text>
+<text class="tick" x="1175.50" y="382" text-anchor="middle">real precision</text>
+<line class="axis" x1="110" y1="360" x2="1338" y2="360"/>
+<line class="axis" x1="110" y1="164" x2="110" y2="360"/>
+<rect class="card" x="48" y="442" width="640" height="280"/>
+<text class="chart-title" x="72" y="473">FID, Lower Is Better</text>
+<line class="grid" x1="110" y1="670.00" x2="658" y2="670.00"/>
+<text class="tick" x="100" y="674.00" text-anchor="end">0.0000</text>
+<line class="grid" x1="110" y1="626.00" x2="658" y2="626.00"/>
+<text class="tick" x="100" y="630.00" text-anchor="end">48.4</text>
+<line class="grid" x1="110" y1="582.00" x2="658" y2="582.00"/>
+<text class="tick" x="100" y="586.00" text-anchor="end">96.7</text>
+<line class="grid" x1="110" y1="538.00" x2="658" y2="538.00"/>
+<text class="tick" x="100" y="542.00" text-anchor="end">145</text>
+<line class="grid" x1="110" y1="494.00" x2="658" y2="494.00"/>
+<text class="tick" x="100" y="498.00" text-anchor="end">193</text>
+<rect x="134.00" y="507.04" width="500.00" height="162.96" fill="#dc2626" rx="5"/>
+<text class="bar-label" x="384.00" y="499.04" text-anchor="middle">179</text>
+<text class="tick" x="384.00" y="692" text-anchor="middle">FID</text>
+<line class="axis" x1="110" y1="670" x2="658" y2="670"/>
+<line class="axis" x1="110" y1="494" x2="110" y2="670"/>
+<rect class="card" x="728" y="442" width="640" height="280"/>
+<text class="chart-title" x="752" y="473">Inception Score, Higher Is Better</text>
+<line class="grid" x1="790" y1="670.00" x2="1338" y2="670.00"/>
+<text class="tick" x="780" y="674.00" text-anchor="end">0.0000</text>
+<line class="grid" x1="790" y1="626.00" x2="1338" y2="626.00"/>
+<text class="tick" x="780" y="630.00" text-anchor="end">0.7516</text>
+<line class="grid" x1="790" y1="582.00" x2="1338" y2="582.00"/>
+<text class="tick" x="780" y="586.00" text-anchor="end">1.50</text>
+<line class="grid" x1="790" y1="538.00" x2="1338" y2="538.00"/>
+<text class="tick" x="780" y="542.00" text-anchor="end">2.25</text>
+<line class="grid" x1="790" y1="494.00" x2="1338" y2="494.00"/>
+<text class="tick" x="780" y="498.00" text-anchor="end">3.01</text>
+<rect x="814.00" y="507.04" width="500.00" height="162.96" fill="#0891b2" rx="5"/>
+<text class="bar-label" x="1064.00" y="499.04" text-anchor="middle">2.78</text>
+<text class="tick" x="1064.00" y="692" text-anchor="middle">IS</text>
+<line class="axis" x1="790" y1="670" x2="1338" y2="670"/>
+<line class="axis" x1="790" y1="494" x2="790" y2="670"/>
+<text class="note" x="48" y="770">For this GAN, accuracy and recall use D(logit) &gt; 0 as real and D(logit) &lt;= 0 as fake. FID/IS use ImageNet Inception features, so treat them as relative signals for Pokemon-like images.</text>
+</svg>
